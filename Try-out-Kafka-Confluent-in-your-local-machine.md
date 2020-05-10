@@ -1,3 +1,15 @@
+[How Kafka differs from traditional messaging system ..JMS/MQ](http://acloudfan.com/mq-jms-kafka)
+<br>Kafka is a distributed messaging or steaming system and is commonly used for message processing, scaling, and handling a huge amount of data efficiently. Whereas Java Message Service aka JMS is a message service which is designed for more complicated systems such as Enterprise Integration Patterns. Apache Kafka is horizontally scalable by adding more partitions where as Traditional message brokers are not possible to scale horizontally.
+
+
+![kafka overview](https://github.com/ranadeepnandy/kafka/blob/master/overview.JPG)
+
+In kafka the producers are the components which produces the messages or events.  The consumers are the apps which consumes the message (like streaming analytics).  The connectors are the components which connects to the legacy system or COTS products, ( A variety of such connectors are available in the Confluent platform). The Streaming components are the apps which reads the data and takes necessary action.
+
+![Architecture](https://github.com/ranadeepnandy/kafka/blob/master/architecture.JPG)
+
+The fault tolerance is a very essential feature which makes kafka as disctributed even streaming.  A kafka cluster consists of multiple brokers which can be hosted in different machines.  A broker can hold multiple topic.  A topic can be replicated across multiple brokers so if one broker goes down then the messages can be retrieved from the the other topics.  Another unique feature of Kafka topic is the partition feature.  In a partition the messages are always in a sequence which is a distinct separation from the traditional JMS.
+
 If you like to quickly set up the kafka instance in your local machine and understand the technicalities...
 The confluent platform is best suited for linux and MacOS environments, and if it is run on windows then some configuration needs to be changed.
 The confluent package can be downloaded from [Windows patch - Confluent](https://github.com/mduhan/confluent-windows-5.0.1)
