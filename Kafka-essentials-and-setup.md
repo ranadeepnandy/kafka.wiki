@@ -5,4 +5,14 @@ The confluent package can be downloaded from
 
 
 
+Start the Zookeeper
+C:\kafka2\bin\windows>zookeeper-server-start.bat ../../etc/kafka/zookeeper.properties
+
+Start the kafka Server
+C:\kafka2\bin\windows>kafka-server-start.bat ../../etc/kafka/server.properties
+
+
+
+
+
 
