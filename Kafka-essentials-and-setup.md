@@ -1,3 +1,4 @@
+If you like to quickly set up the kafka instance in your local machine and understand the technicalities...
 The confluent platform is best suited for linux and MacOS environments, and if it is run on windows then some configuration needs to be changed.
 The confluent package can be downloaded from [Windows patch - Confluent](https://github.com/mduhan/confluent-windows-5.0.1)
 
